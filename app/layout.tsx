@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 
 const jost = localFont({
   src: "./fonts/Jost.ttf",
@@ -11,12 +9,12 @@ const jost = localFont({
   display: "swap",
 });
 
-const title = "Island Freeze | Frozen Cocktails";
+const title = "Island Freeze | Coming soon";
 const description =
-  "Frozen Margarita and Mango Margarita in a cup you keep. Coming to Aruba in 2027.";
+  "Paradise, served frozen. Coming soon to Aruba.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://island-freeze.vercel.app"),
+  metadataBase: new URL("https://island-freeze.com"),
   title,
   description,
   openGraph: { title, description, type: "website" },
@@ -25,11 +23,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={jost.variable}>
-      <body className="flex min-h-screen flex-col">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }

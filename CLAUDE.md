@@ -22,3 +22,7 @@ Next.js 16 (App Router), React 19 + TypeScript, Tailwind CSS v3. Hosted on Verce
 - The 2-flavor machine leads; the 3-flavor machine is secondary.
 - No unit economics beyond the "about 70%" target. No sales claims before a machine is live.
 - Contact address and Instagram name (@island.freeze.aruba) are in `lib/site.ts`. `islandfreeze.com` is NOT ours; we own `island-freeze.com`.
+
+## TEASER MODE (since 2026-12-16)
+The live site is one "Coming soon" page. Do not show or mention the machine, cups, flavors or the bar offer until the owner says so.
+The full site is saved in the local git tag `full-site-for-launch`.

@@ -4,11 +4,11 @@ const nextConfig = {
     unoptimized: true,
   },
   async redirects() {
-    return [
-      { source: "/system", destination: "/bars", permanent: true },
-      { source: "/partner", destination: "/bars#contact", permanent: true },
-      { source: "/about", destination: "/", permanent: true },
-    ];
+    return ["/bars", "/system", "/partner", "/about"].map((source) => ({
+      source,
+      destination: "/",
+      permanent: false,
+    }));
   },
 };
 
