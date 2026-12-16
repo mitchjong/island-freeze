@@ -6,20 +6,53 @@
   html {
     scroll-behavior: smooth;
   }
-
   body {
-    @apply bg-white text-gray-900;
+    @apply bg-white font-sans text-lg text-night antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-bold;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    @apply outline outline-[3px] outline-offset-2 outline-gold;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 }
 
-@layer utilities {
-  .text-gradient {
-    @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, #06b6d4, #8b5cf6);
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-6xl px-5 sm:px-8;
   }
-
-  .text-gradient-coral {
-    @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, #f97316, #ec4899);
+  .btn {
+    @apply inline-block self-stretch rounded-full border-2 border-transparent px-8 py-4 text-center font-bold transition-colors;
+  }
+  .btn-gold {
+    @apply btn bg-gold text-night hover:bg-white;
+  }
+  .btn-line {
+    @apply btn border-2 border-white text-white hover:bg-white hover:text-night;
+  }
+  .btn-deep {
+    @apply btn bg-deep text-white hover:bg-night;
+  }
+  .field {
+    @apply w-full rounded-xl border border-night/25 bg-white px-4 py-3 text-base;
+  }
+  .wave-hero {
+    background: #2490e4 url("/brand/wave-hero-mobile.webp") bottom / cover no-repeat;
+  }
+  .wave-banner {
+    background: #2490e4 url("/brand/wave-banner.webp") bottom / cover no-repeat;
+  }
+  @media (min-width: 1024px) {
+    .wave-hero {
+      background-image: url("/brand/wave-hero.webp");
+    }
   }
 }

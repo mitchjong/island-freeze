@@ -1,27 +1,21 @@
 # Island Freeze Website
 
-Business website for **Island Freeze** — frozen cocktails & tropical slushies based in Aruba.
+Business website for **Island Freeze**: frozen cocktail machines for bars and resorts, based in Aruba, meant to be franchised later.
 
 ## Stack
-- Next.js 15 (App Router)
-- React 19 + TypeScript
-- Tailwind CSS v3
-
-## Dev
-```bash
-npm run dev     # start dev server at http://localhost:3000
-npm run build   # production build
-npm run lint    # lint
-```
+Next.js 16 (App Router), React 19 + TypeScript, Tailwind CSS v3. Hosted on Vercel (`island-freeze.vercel.app`); a push to `main` deploys.
 
 ## Pages
-- `/` — Home (hero, features, bestsellers, CTA)
-- `/menu` — Full drink menu with categories and pricing
-- `/about` — Story and brand values
-- `/contact` — Hours, address, contact form, map placeholder
+`/`, `/system`, `/about`, `/partner`
 
-## Customization Notes
-- Update address, phone, email, Instagram in `app/contact/page.tsx`
-- Replace map placeholder with a real Google Maps `<iframe>` in `app/contact/page.tsx`
-- Menu items and prices are in `app/menu/page.tsx`
-- Brand colors: teal `#06b6d4`, dark navy `#0c1a2e`
+## Brand ("Wave", chosen 2026-12-16)
+- Palette in `tailwind.config.ts`: night, deep, blue, lagoon, mint, gold, orange, coral. The old teal/navy look is retired.
+- Font: Jost (open license, file in `app/fonts`).
+- Art in `public/brand/`. Full Brand Profile Guide is in Dropbox under `Island Freeze Slushy Machines/Brand`.
+- White text only on night or deep, or large text on blue. Never small white text on mint, gold or orange.
+
+## Content rules
+- Confirmed flavors: Margarita and Mango Margarita only. No other flavors, no drinks or fruit in artwork.
+- The cup is a design, not yet ordered.
+- No unit economics beyond the "about 70%" target. No sales claims before a machine is live.
+- Contact address is in `lib/site.ts`. `islandfreeze.com` is NOT ours; we own `island-freeze.com`.
