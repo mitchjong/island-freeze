@@ -22,7 +22,7 @@ export default function PartnerForm() {
     const lines = Array.from(data.entries())
       .filter(([, v]) => String(v).trim())
       .map(([k, v]) => `${k}: ${v}`);
-    const subject = `Island Freeze partner request: ${data.get("Business")}`;
+    const subject = `Island Freeze bar request: ${data.get("Business")}`;
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
       lines.join("\r\n"),
     )}`;

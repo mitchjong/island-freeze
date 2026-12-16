@@ -1,9 +1,10 @@
-// Change the public contact address here; it is used on every page.
+// Change the public contact details here; they are used on every page.
 export const CONTACT_EMAIL = "info@protegysupplements.com";
+export const INSTAGRAM = "island.freeze.aruba";
+export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM}/`;
 
 export const NAV = [
-  { href: "/", label: "Home" },
-  { href: "/system", label: "The system" },
-  { href: "/about", label: "About" },
-  { href: "/partner", label: "Partner with us" },
+  { href: "/#drinks", label: "Drinks" },
+  { href: "/#cup", label: "The cup" },
+  { href: "/#find-us", label: "Where to find us" },
 ];

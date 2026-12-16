@@ -30,7 +30,7 @@
     @apply mx-auto max-w-6xl px-5 sm:px-8;
   }
   .btn {
-    @apply inline-block self-stretch rounded-full border-2 border-transparent px-8 py-4 text-center font-bold transition-colors;
+    @apply inline-block rounded-full border-2 border-transparent px-8 py-4 text-center font-bold transition-colors;
   }
   .btn-gold {
     @apply btn bg-gold text-night hover:bg-white;
@@ -43,16 +43,5 @@
   }
   .field {
     @apply w-full rounded-xl border border-night/25 bg-white px-4 py-3 text-base;
-  }
-  .wave-hero {
-    background: #2490e4 url("/brand/wave-hero-mobile.webp") bottom / cover no-repeat;
-  }
-  .wave-banner {
-    background: #2490e4 url("/brand/wave-banner.webp") bottom / cover no-repeat;
-  }
-  @media (min-width: 1024px) {
-    .wave-hero {
-      background-image: url("/brand/wave-hero.webp");
-    }
   }
 }

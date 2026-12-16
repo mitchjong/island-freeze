@@ -13,7 +13,7 @@ const jost = localFont({
 
 const title = "Island Freeze | Frozen Cocktails";
 const description =
-  "Frozen cocktail machines for bars, restaurants and resorts in Aruba. We install the machine and supply the product.";
+  "Frozen Margarita and Mango Margarita in a cup you keep. Coming to Aruba in 2027.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://island-freeze.vercel.app"),

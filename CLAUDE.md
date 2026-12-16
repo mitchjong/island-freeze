@@ -6,7 +6,9 @@ Business website for **Island Freeze**: frozen cocktail machines for bars and re
 Next.js 16 (App Router), React 19 + TypeScript, Tailwind CSS v3. Hosted on Vercel (`island-freeze.vercel.app`); a push to `main` deploys.
 
 ## Pages
-`/`, `/system`, `/about`, `/partner`
+- `/` is for guests: drinks, cup, where to find us, Instagram. No machine economics here.
+- `/bars` is for bar owners: free machine, roles, margin target, contact form.
+- `/system`, `/partner` and `/about` redirect.
 
 ## Brand ("Wave", chosen 2026-12-16)
 - Palette in `tailwind.config.ts`: night, deep, blue, lagoon, mint, gold, orange, coral. The old teal/navy look is retired.
@@ -16,6 +18,7 @@ Next.js 16 (App Router), React 19 + TypeScript, Tailwind CSS v3. Hosted on Verce
 
 ## Content rules
 - Confirmed flavors: Margarita and Mango Margarita only. No other flavors, no drinks or fruit in artwork.
-- The cup is a design, not yet ordered.
+- The cup is a 16 oz double-wall reusable souvenir cup; a design, not yet ordered.
+- The 2-flavor machine leads; the 3-flavor machine is secondary.
 - No unit economics beyond the "about 70%" target. No sales claims before a machine is live.
-- Contact address is in `lib/site.ts`. `islandfreeze.com` is NOT ours; we own `island-freeze.com`.
+- Contact address and Instagram name (@island.freeze.aruba) are in `lib/site.ts`. `islandfreeze.com` is NOT ours; we own `island-freeze.com`.
