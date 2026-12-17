@@ -13,6 +13,8 @@ Next.js 16 (App Router), React 19 + TypeScript, Tailwind CSS v3. Hosted on Verce
 ## Brand ("Wave", chosen 2026-12-16)
 - Palette in `tailwind.config.ts`: night, deep, blue, lagoon, mint, gold, orange, coral. The old teal/navy look is retired.
 - Font: Jost (open license, file in `app/fonts`).
+- Logo (approved 2026-12-16): `public/brand/logo.svg`, name with lime and straw on a Night base. Teaser pages use this version without "Frozen Cocktails". Never put a country name on the machine; the country goes only on the souvenir cup. The old palm and wave logo is retired, also inside the `full-site-for-launch` tag: replace it there before launch.
+- Yellow `#FFD23C` is the logo accent.
 - Art in `public/brand/`. Full Brand Profile Guide is in Dropbox under `Island Freeze Slushy Machines/Brand`.
 - White text only on night or deep, or large text on blue. Never small white text on mint, gold or orange.
 
